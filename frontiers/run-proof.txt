@@ -1,0 +1,7 @@
+PASS 3 4 0; 15625 top grid; max=5
+PASS 3 5 1; 46656 top grid; max=5
+PASS 3 6 1; 117649 top grid; max=5
+PASS 4 4 0; 390625 top grid; max=5
+PASS 4 5 0; 1679616 top grid; max=5
+PASS 4 6 0; 5764801 top grid; max=5
+FAIL 4 5 1 k=4 runs 2 3 1 4 1 5 1 1; g=4 possible=47 stable=43

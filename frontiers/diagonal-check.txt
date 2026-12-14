@@ -1,0 +1,4 @@
+four-row misere cutoff 5 certified on 6561 fine states
+threshold-4 normal counterexample: (14, 13, 10, 7, 1, 1, 1) 5 (12, 11, 8, 5, 1, 1, 1) 6
+five-row misere diagonal certified on 760 fine states
+PASS

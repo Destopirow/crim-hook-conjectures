@@ -12,6 +12,10 @@ We derive **Conjectures 7, 8, and 9** of Bašić, Gottlieb, and Krnc, [*CRIM: A 
 
 A [companion preprint (PDF)](misere.pdf) gives the complete outcome classification for the variant in which having no move wins. The [proof](misere.md) shows that only fully peelable boards change outcome. At every even perimeter at least eight, exactly **5/8** of all diagrams lose in either convention, although the losing diagrams differ. The [independent checker](check_misere.py) evaluates both conventions directly and verifies the counting formulas with exact series. An [all-length automaton certificate](AUTOMATA.md) independently verifies both outcome recursions. This concerns single-board outcomes, not misère disjunctive sums.
 
+## Exact values for nine rows and new area laws
+
+[Further results, proofs and replay](frontiers/README.md): arbitrary-width normal-play nimbers for every CRIM board with at most nine rows (or columns), exact run-pair cutoffs, two nonregular misère value languages on a five-row family, and the **5/18** limiting losing probability under either convention for a uniform partition of a fixed area. The logarithmic frequency of boards whose outcome changes is also determined.
+
 ## Existing work and new scope
 
 The all-position boundary-word score is due to the contributor Denyven. In Lean it is [`q5`](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/arxiv-2606.16828.lean#L839-L842); see the [public proof submission](https://github.com/lefttosolve2/open-math-agents/pull/17107). We supply the three partition-family derivations and the padding characterizations, not a new proof of that general result, nor a characterization of all Sprague–Grundy values. The original authors' thick-hook and ordinary-hook formulas are also prior work. The preprint is AI-assisted with an independent mathematical and finite computational check, not peer-reviewed; no exhaustive priority claim is made.

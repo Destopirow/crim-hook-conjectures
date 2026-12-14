@@ -1,0 +1,5 @@
+PASS rows bound=9 cutoff=5 terminal=0 states=40353607 max=6
+PASS rows bound=6 cutoff=4 terminal=0 states=46656 max=6
+PASS rows bound=4 cutoff=5 terminal=1 states=2401 max=6
+PASS runs bound=4 cutoff=4 terminal=0 states=406900 max=5
+PASS runs bound=3 cutoff=5 terminal=1 states=47988 max=5

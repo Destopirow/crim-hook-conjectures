@@ -1,0 +1,9 @@
+SYMBOLIC PASS r,t,m 4 4 0; 1296 coarse / 2401 fine; max nimber 5; witness rows 6 5 5 2 
+SYMBOLIC PASS r,t,m 5 4 0; 7776 coarse / 16807 fine; max nimber 5; witness rows 6 5 5 2 
+SYMBOLIC PASS r,t,m 6 4 0; 46656 coarse / 117649 fine; max nimber 6; witness rows 7 6 5 2 2 1 
+SYMBOLIC FAIL r,t,m 7 4 0 for 1 0 0 4 3 3 1 ; g=6 possible-mask=63 forced-mask=31
+SYMBOLIC PASS r,t,m 7 5 0; 823543 coarse / 2097152 fine; max nimber 6; witness rows 7 6 5 2 2 1 
+SYMBOLIC PASS r,t,m 8 5 0; 5764801 coarse / 16777216 fine; max nimber 6; witness rows 7 6 5 2 2 1 
+SYMBOLIC PASS r,t,m 9 5 0; 40353607 coarse / 134217728 fine; max nimber 6; witness rows 7 6 5 2 2 1 
+SYMBOLIC PASS r,t,m 4 5 1; 2401 coarse / 4096 fine; max nimber 6; witness rows 5 4 3 1 
+SYMBOLIC FAIL r,t,m 5 6 1 for 1 6 5 3 0 ; g=4 possible-mask=47 forced-mask=43
