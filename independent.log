@@ -1,0 +1,4 @@
+C9 direct Young diagrams: 1156 parity self-conjugate boards of 48620; all passed
+C7 direct Young diagrams: 4225 ordered losing-thick-hook pairs; all passed
+C8 direct Young diagrams: 9558 valid losing-hook and losing-board stacks; all passed
+Both padding formulas checked against 97238 direct nonempty-diagram games, including 21470 odd-rank starting positions.
