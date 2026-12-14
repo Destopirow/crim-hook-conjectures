@@ -1,0 +1,3 @@
+normal raw formula states 338 minimal DFA states 18 proof product states 383
+misere raw formula states 338 minimal DFA states 16 proof product states 357
+PASS: universal recursion identities for both score formulas.

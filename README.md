@@ -10,7 +10,7 @@ We derive **Conjectures 7, 8, and 9** of Bašić, Gottlieb, and Krnc, [*CRIM: A 
 
 ## Misère outcomes and exact perimeter counts
 
-A [companion preprint (PDF)](misere.pdf) gives the complete outcome classification for the variant in which having no move wins. The [proof](misere.md) shows that only fully peelable boards change outcome. At every even perimeter at least eight, exactly **5/8** of all diagrams lose in either convention, although the losing diagrams differ. The [independent checker](check_misere.py) evaluates both conventions directly and verifies the counting formulas with exact series. This concerns single-board outcomes, not misère disjunctive sums.
+A [companion preprint (PDF)](misere.pdf) gives the complete outcome classification for the variant in which having no move wins. The [proof](misere.md) shows that only fully peelable boards change outcome. At every even perimeter at least eight, exactly **5/8** of all diagrams lose in either convention, although the losing diagrams differ. The [independent checker](check_misere.py) evaluates both conventions directly and verifies the counting formulas with exact series. An [all-length automaton certificate](AUTOMATA.md) independently verifies both outcome recursions. This concerns single-board outcomes, not misère disjunctive sums.
 
 ## Existing work and new scope
 
