@@ -8,6 +8,10 @@ We derive **Conjectures 7, 8, and 9** of Bašić, Gottlieb, and Krnc, [*CRIM: A 
 
 [Preprint PDF](paper.pdf) · [Proof and scope](proof.md) · [Two padding characterizations, Q5–Q6](padding.md) · [中文结果](README.zh.md) · [Independent finite diagnostics](check_diagrams.py)
 
+## Misère outcomes and exact perimeter counts
+
+A [companion preprint (PDF)](misere.pdf) gives the complete outcome classification for the variant in which having no move wins. The [proof](misere.md) shows that only fully peelable boards change outcome. At every even perimeter at least eight, exactly **5/8** of all diagrams lose in either convention, although the losing diagrams differ. The [independent checker](check_misere.py) evaluates both conventions directly and verifies the counting formulas with exact series. This concerns single-board outcomes, not misère disjunctive sums.
+
 ## Existing work and new scope
 
 The all-position boundary-word score is due to the contributor Denyven. In Lean it is [`q5`](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/arxiv-2606.16828.lean#L839-L842); see the [public proof submission](https://github.com/lefttosolve2/open-math-agents/pull/17107). We supply the three partition-family derivations and the padding characterizations, not a new proof of that general result, nor a characterization of all Sprague–Grundy values. The original authors' thick-hook and ordinary-hook formulas are also prior work. The preprint is AI-assisted with an independent mathematical and finite computational check, not peer-reviewed; no exhaustive priority claim is made.

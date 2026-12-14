@@ -1,0 +1,2 @@
+PASS: direct diagram game outcomes for all 32768 partitions of perimeter at most 16.
+PASS: exact power-series reconstruction through degree 63.
